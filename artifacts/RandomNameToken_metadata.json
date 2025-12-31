@@ -279,11 +279,11 @@
 	},
 	"sources": {
 		"contracts/Jill.sol": {
-			"keccak256": "0xdde437159958b6cbe573b3cca26998a0c7de45606f82f08dfebefe4d3e6ff86e",
+			"keccak256": "0x9cb446cb4be540e41c530147b0c1b7083bb776e338629f90b97aa103c0045118",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://d13304585505b34b27aceab906ef499bc66f9e4da3e2dc2e30513ee9e8169527",
-				"dweb:/ipfs/QmWVAfUF8rMuWnbyqVgLf7mbjkyiD2qpTfzbqAdd2FEP73"
+				"bzz-raw://959c698d345ee106f0fd456d9c5b5dd41914b83c117653446d22e152063e9555",
+				"dweb:/ipfs/QmfYbPp1zAYyzd7dTmfCdNSPa4K3HxN2q1ex1rdEFQxz4A"
 			]
 		}
 	},

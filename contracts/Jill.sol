@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: MIT
-pragma solidity ^0.8.0;
+pragma solidity ^0.8.18;
 
 /// @title RandomNameToken - a tiny ERC20 that generates a pseudo-random name & symbol at deployment
 /// @notice This is for demo/testing. The randomness uses block properties and is NOT secure.
@@ -43,7 +43,8 @@ contract RandomNameToken {
         ];
 
         // Pseudo-random seed (not secure)
-        bytes32 seed = keccak256(abi.encodePacked(block.timestamp, block.difficulty, msg.sender));
+        // Use block.prevrandao (post-merge) instead of block.difficulty
+        bytes32 seed = keccak256(abi.encodePacked(block.timestamp, block.prevrandao, msg.sender));
 
         uint256 idxA = uint256(seed) % adjectives.length;
         uint256 idxN = (uint256(seed) >> 16) % nouns.length;
